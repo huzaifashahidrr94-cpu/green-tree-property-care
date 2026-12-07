@@ -20,9 +20,6 @@ a{color:inherit}
 .grain{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.05;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");}
 
-/* ---------- film intro ---------- */
-  align-items:center;justify-content:center;text-align:center;cursor:default;
-  transition:opacity .5s ease,visibility .5s;}
 @keyframes load{from{width:0}to{width:100%}}
 @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
 
@@ -151,6 +148,11 @@ html.js .reveal{opacity:0;transform:translateY(110px) scale(.86) rotate(1.5deg);
 .stack-card h3{font-size:clamp(26px,3.6vw,42px);font-weight:400;line-height:1.15}
 .stack-card p{margin-top:14px;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.7;color:var(--cream);max-width:52ch}
 .stack-card .tag{display:inline-block;margin-top:20px;font-family:Arial,Helvetica,sans-serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(232,182,76,.5);padding:8px 14px;border-radius:999px}
+@keyframes cardfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.stack-card:nth-child(1)>div:nth-child(2){animation:cardfloat 4.5s ease-in-out 1.6s infinite}
+.stack-card:nth-child(2)>div:nth-child(2){animation:cardfloat 4.5s ease-in-out 2s infinite}
+.stack-card:nth-child(3)>div:nth-child(2){animation:cardfloat 4.5s ease-in-out 2.4s infinite}
+.stack-card:nth-child(4)>div:nth-child(2){animation:cardfloat 4.5s ease-in-out 2.8s infinite}
 .stack-img{margin-top:26px;border-radius:14px;overflow:hidden}
 .stack-img img{width:100%;height:220px;object-fit:cover;display:block;animation:imgzoom 16s ease-in-out infinite alternate}
 
@@ -589,6 +591,9 @@ footer a{color:var(--amber);text-decoration:none}
     card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
   });
 })();
+</script>
+<script>
+setTimeout(function(){var r=document.querySelectorAll('.reveal'),any=false;for(var i=0;i<r.length;i++){if(r[i].classList.contains('in')){any=true;break;}}if(!any){for(var j=0;j<r.length;j++){r[j].classList.add('in');}}},3000);
 </script>
 </body>
 </html>
