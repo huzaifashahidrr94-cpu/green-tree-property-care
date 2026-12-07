@@ -12,7 +12,7 @@
   --line:rgba(243,234,216,.16);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:hidden}
 body{background:var(--ink);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
 body.locked{overflow:hidden}
 a{color:inherit}
@@ -138,7 +138,7 @@ section{position:relative;z-index:3;padding:clamp(70px,10vw,130px) clamp(18px,5v
 .sec-label{font-family:Arial,Helvetica,sans-serif;letter-spacing:.4em;font-size:12px;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
 .sec-title{font-size:clamp(30px,4.6vw,58px);line-height:1.08;font-weight:400;max-width:20ch}
 .sec-title em{font-style:italic;color:var(--amber)}
-.reveal{opacity:0;transform:translateY(110px) scale(.86) rotate(1.5deg);transition:opacity 1s ease,transform 1s cubic-bezier(.16,1,.3,1);will-change:transform,opacity}
+.reveal{opacity:0;transform:translateY(110px) scale(.86) rotate(1.5deg);transition:opacity 1s ease,transform 1s cubic-bezier(.16,1,.3,1);will-change:opacity}
 .reveal-left{transform:translateX(-130px) rotate(-2deg) scale(.88)}
 .reveal-right{transform:translateX(130px) rotate(2deg) scale(.88)}
 .reveal-zoom{transform:scale(.6);opacity:0}
@@ -320,7 +320,7 @@ footer a{color:var(--amber);text-decoration:none}
       <h2 class="sec-title">One crew. <em>Every part of the yard.</em></h2>
     </div>
     <div class="stack">
-      <article class="stack-card reveal">
+      <article class="stack-card">
         <div class="big">01</div>
         <div>
           <h3>Tree Service</h3>
@@ -329,7 +329,7 @@ footer a{color:var(--amber);text-decoration:none}
           <div class="stack-img"><img data-photo="forest" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="A misty evergreen forest"></div>
         </div>
       </article>
-      <article class="stack-card reveal">
+      <article class="stack-card">
         <div class="big">02</div>
         <div>
           <h3>Lawn Care &amp; Seeding</h3>
@@ -338,7 +338,7 @@ footer a{color:var(--amber);text-decoration:none}
           <div class="stack-img"><img data-photo="lawn" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="A lush green lawn up close"></div>
         </div>
       </article>
-      <article class="stack-card reveal">
+      <article class="stack-card">
         <div class="big">03</div>
         <div>
           <h3>Landscaping &amp; Design</h3>
@@ -347,7 +347,7 @@ footer a{color:var(--amber);text-decoration:none}
           <div class="stack-img"><img data-photo="plant" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Hands planting seedlings in fresh soil"></div>
         </div>
       </article>
-      <article class="stack-card reveal">
+      <article class="stack-card">
         <div class="big">04</div>
         <div>
           <h3>Seasonal &amp; Property Care</h3>
